@@ -1,12 +1,12 @@
 # Credits
 
-## Design
+## Design and code
 
-- Visual style adapted from **NOVARA Creative Studio** by HorizonX, used under the HorizonX membership commercial license: https://horizonx.so/terms
+- The cover's liquid effect (`assets/hero-fluid.js`) is adapted from **Kai Rennard** by HorizonX, used under the HorizonX membership commercial license: https://horizonx.so/terms
 
 ## Fonts
 
-- **Archivo** and **Space Mono**, loaded from Google Fonts (SIL Open Font License).
+- **Big Shoulders Display**, **Hanken Grotesk** and **Archivo**, loaded from Google Fonts (SIL Open Font License).
 
 ## Images
 
