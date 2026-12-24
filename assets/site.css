@@ -26,6 +26,16 @@ section{scroll-margin-top:72px}
 .nav-links a:hover,.nav-links a.active{background:#262624;color:var(--ink)}
 .nav-book{background:var(--ink);color:var(--bg);border:1px solid var(--ink);padding:12px 20px;font-weight:700}
 .nav-book:hover{background:transparent;color:var(--ink)}
+.nav .nav-ig{width:44px;height:44px;flex:0 0 auto;display:grid;place-items:center;background:#141414;border:1px solid #262626}
+.nav-ig svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}
+.nav .nav-ig:hover{background:var(--ink);color:var(--bg)}
+
+/* INSTAGRAM */
+.follow{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 24px;margin-top:clamp(28px,5vh,52px);padding:clamp(24px,3.4vw,44px);border:1px solid #2c2c2b;border-radius:var(--radius);transition:background .25s,color .25s}
+.follow .mono{color:var(--ink-dim);transition:color .25s}
+.follow .display{font-size:clamp(26px,4.4vw,72px)}
+.follow:hover{background:var(--ink);color:var(--bg)}
+.follow:hover .mono{color:inherit}
 
 /* HERO */
 .hero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#060606}
