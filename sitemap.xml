@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://gioprodz.com/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://gioprodz.com/assets/work-celebration.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/work-swing.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/work-gold-helmet.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/work-eyes-up.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/work-tunnel.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/work-huddle.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/work-puck-battle.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/work-sideline.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/hero-dugout.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gioprodz.com/hockey-photography/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://gioprodz.com/assets/work-celebration.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/work-eyes-up.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/work-tunnel.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/work-puck-battle.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/work-high-fives.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/work-slapshot.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/services-bench-talk.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/about-number-ten.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gioprodz.com/football-photography/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://gioprodz.com/assets/work-gold-helmet.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/work-huddle.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/work-sideline.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gioprodz.com/baseball-photography/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://gioprodz.com/assets/work-swing.webp</image:loc></image:image>
+    <image:image><image:loc>https://gioprodz.com/assets/hero-dugout.webp</image:loc></image:image>
+  </url>
+</urlset>
